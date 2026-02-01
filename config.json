@@ -1,0 +1,22 @@
+{
+    "openai": {
+        "model": "gpt-4o",
+        "temperature": 0.7
+    },
+    "mcp_servers": {
+        "query": {
+            "name": "RocketReach Query Server",
+            "path": "./mcp_query/main.py"
+        },
+        "format": {
+            "name": "JSON Format Server",
+            "path": "./mcp_format/main.py"
+        }
+    },
+    "rocketreach": {
+        "base_url": "https://api.rocketreach.co/api/v2",
+        "endpoints": {
+            "search": "/person/search"
+        }
+    }
+}
